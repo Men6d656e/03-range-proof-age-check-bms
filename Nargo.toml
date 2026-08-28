@@ -1,0 +1,6 @@
+[package]
+name = "range_proof_age_check"
+type = "bin"
+authors = [""]
+
+[dependencies]
